@@ -1,0 +1,22 @@
+{
+  "__location": "📁 FILE LOCATION: btc-tipjar/packages/contracts/package.json",
+  "name": "@btc-tipjar/contracts",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "compile": "hardhat compile",
+    "deploy:local": "hardhat ignition deploy ./ignition/modules/TipJar.ts --network localhost",
+    "deploy:midl": "hardhat ignition deploy ./ignition/modules/TipJar.ts --network midlRegtest",
+    "verify": "hardhat verify --network midlRegtest",
+    "node": "hardhat node",
+    "test": "hardhat test"
+  },
+  "devDependencies": {
+    "@nomicfoundation/hardhat-ignition-ethers": "^0.15.0",
+    "@nomicfoundation/hardhat-toolbox": "^5.0.0",
+    "dotenv": "^16.4.5",
+    "hardhat": "^2.22.5",
+    "typescript": "^5.4.5",
+    "ts-node": "^10.9.2"
+  }
+}
