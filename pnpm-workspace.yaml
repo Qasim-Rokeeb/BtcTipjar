@@ -1,0 +1,14 @@
+{
+  "__location": "📁 FILE LOCATION: btc-tipjar/package.json  (ROOT of project)",
+  "name": "btc-tipjar",
+  "private": true,
+  "workspaces": ["packages/*", "apps/*"],
+  "scripts": {
+    "dev": "turbo run dev",
+    "build": "turbo run build",
+    "compile": "turbo run compile"
+  },
+  "devDependencies": {
+    "turbo": "^2.0.0"
+  }
+}
